@@ -1,13 +1,18 @@
-Hi there 👋
+### Hi there 👋 I'm Dalumzi
 
-<p>I'm Dalumzi, a 3rd year Software Development student at Nelson Mandela University in South Africa.</p>
-<p>I design and build whatever I can imagine.</p>
-<p>If an I dea pops into my head, chances are I will build it and ship it.</p>
-<p>My main tech stack is C#, HTML, CSS, JavaScript, React.</p>
+I am a **Software Development Graduate** from Nelson Mandela University (South Africa), graduating in April 2027. 
 
-<b>Fun Facts:</b>
+I don't just study code—I build with it. If an idea pops into my head, chances are I will build it and ship it. I am currently transitioning from the classroom to the codebase and am **actively looking for my first full-time role as a Junior Developer.**
 
-<ul>
-    <li>I like Tea instead of Coffee</li>
-    <li><b>Hobbies:</b></li> Building things, Gym, Movies
-</ul>
+- 🔭 **I’m currently working on:** A full-stack, real-time Task Management App (Trello/Jira-lite) using React, ASP.NET Core, and SignalR.
+- 💼 **What I'm looking for:** A Junior Software Developer, Full-Stack, or Backend role where I can contribute to real-world projects, learn from senior devs, and write clean, scalable code.
+- 🛠️ **My main tech stack:** C#, ASP.NET Core, SQL Server, JavaScript, React, HTML, CSS.
+
+**Fun Facts:**
+- 🍵 I like Tea instead of Coffee (A controversial developer opinion!)
+- 🏋️ **Hobbies:** Building things, Gym, Movies
+
+📫 **How to reach me:** 
+www.linkedin.com/in/dalumzi-sigcu-818392234 | Dalumzisigcu@gmail.com 
+
+*"The best way to predict the future is to invent it." – Alan Kay*
