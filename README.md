@@ -16,6 +16,6 @@ I don't just study code—I build with it. If an idea pops into my head, chances
 - 🏋️ **Hobbies:** Building things, Gym, Movies
 
 📫 **How to reach me:** 
-www.linkedin.com/in/dalumzi-sigcu-818392234 | Dalumzisigcu@gmail.com 
+www.linkedin.com/in/dalumzi-sigcu-818392234 | Dalumzisigcu@gmail.com | https://dalumzi-portfolio.vercel.app/
 
 *"The best way to predict the future is to invent it." – Alan Kay*
