@@ -1,3 +1,6 @@
+<a href="https://dalumzi-portfolio.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_View_My_Live_Portfolio-0052cc?style=for-the-badge" alt="Portfolio" />
+</a>
 ### Hi there 👋 I'm Dalumzi
 
 I am a **Software Development Graduate** from Nelson Mandela University (South Africa), graduating in April 2027. 
